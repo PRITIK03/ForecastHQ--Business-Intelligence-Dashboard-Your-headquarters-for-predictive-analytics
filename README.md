@@ -1,4 +1,4 @@
-# InsightFlow - Enterprise-Grade AI Analytics Dashboard
+# InsightFlow - Enterprise-Grade AI Analytics Dashboard.
 
 <p align="center">
   <img src="https://img.shields.io/badge/Next.js-16-black?style=for-the-badge&logo=next.js" alt="Next.js">
